@@ -48,7 +48,7 @@ const toGradePoint = (transmutedValue) => {
 };
 
 const defaultColumnByTerm = {
-  prelim: { label: '', max: 50 },
+  prelim: { label: '', max: 100 },
   midterm: { label: '', max: 100 },
   finals: { label: '', max: 100 },
 };
