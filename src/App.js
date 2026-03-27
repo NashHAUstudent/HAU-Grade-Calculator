@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import './App.css';
 
 const STORAGE_KEY = 'mag-sshift-grade-calculator-v1';
@@ -869,6 +870,7 @@ function App() {
           </a>
         </footer>
       </main>
+      <Analytics />
     </div>
   );
 }
